@@ -1,0 +1,24 @@
+.contenedor-formula {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.leyenda p {
+  color: #b03a2e;
+  margin: 2px 0;
+  font-size: 14px;
+}
+
+.caja-input {
+  --background: #efefef;
+  border-bottom: 1px solid #888;
+  margin-top: 16px;
+}
+
+.texto-resultado {
+  font-size: 16px;
+  color: #000;
+  margin-top: 16px;
+}
